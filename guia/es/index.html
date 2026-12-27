@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="guia-formato" content="2.1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visión 2027: ¿vas a dormir o vas a probar?</title>
+<meta name="description" content="¿Estás listo para 2027? La carta de Nei Maldaner sobre el fin de INEMA.VIP en Telegram, el PRO, 40 mil millones de tokens y la escalera AL1 a AL7.">
+<meta property="og:title" content="Y en 2027, ¿vas a dormir o vas a probar?">
+<meta property="og:description" content="La carta, los números y tu próximo escalón con IA. Gratis en inema.club.">
+<meta property="og:image" content="https://inematds.github.io/vip-club-pro/guia/assets/banner-es.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/vip-club-pro/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/vip-club-pro/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/vip-club-pro/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
+    --txt:#e9e9ee; --mut:#9a9aa6;
+    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
+    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
+    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68;
+    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
+    --dica:#FEF9C3; --dica-b:#EAB308;
+    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
+  svg{flex:none}
+  code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* barra do topo */
+  .topo{border-bottom:1px solid var(--line)}
+  .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
+  .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
+  .marca{display:inline-flex;align-items:center;gap:7px}
+  .marca .logo{color:var(--amb-t)}
+  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
+  .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px}
+  .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
+  .lang a.on{color:var(--txt);background:var(--bg2)}
+
+  /* TOPO */
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:start;padding-top:40px;padding-bottom:56px}
+  .h-top{grid-area:top}.h-bot{grid-area:bot;align-self:start}
+  .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
+  .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
+  .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
+  .manchete .l{display:block;text-wrap:balance}
+  .manchete em{font-style:normal;color:var(--amb-t)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
+  body.light a.btn{text-decoration:none}
+  .btn svg{width:18px;height:18px}
+  .btn.ghost{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost:hover{border-color:var(--mut);filter:none}
+  .fatos{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:.97rem}
+  .fatos li{display:flex;gap:10px;align-items:flex-start}
+  .fatos svg{width:18px;height:18px;margin-top:.22em}
+  .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35);align-self:start}
+  .hero .f2{grid-area:f2}.hero .f1{grid-area:f1}
+  .hero .f1 img,.hero .f2 img{display:block;width:100%;height:auto}
+  .hero .f1 img{aspect-ratio:16/9;object-fit:cover}
+
+  /* seções */
+  section{padding:68px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;text-wrap:balance}
+  .sub{color:var(--mut);margin-top:12px;max-width:40em}
+  .kicker{font:800 clamp(1.35rem,2.6vw,1.75rem)/1.1 Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px;padding-bottom:12px;border-bottom:3px solid var(--fill);display:inline-block}
+  .frase{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6}
+  .tres-j{margin:16px 0;padding-left:1.2em;display:grid;gap:8px;font-size:1.05rem}
+  .tres-j b{color:var(--amb-t)}
+  .mut{color:var(--mut);font-size:.97rem}
+  .analogia{margin-top:22px;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px;max-width:52em}
+  .analogia b{font-family:Sora,sans-serif;font-weight:600}
+  .largo{margin:28px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .largo img{display:block;width:100%;height:auto}
+  .largo.topo-sec{margin:0}
+  .risco{border:0;border-top:1px solid var(--line);margin:44px 0 40px}
+
+  /* o que é: as duas letras */
+  .gemeas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px;max-width:640px}
+  .gemea{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+  .gemea.f{border-color:var(--bad);background:var(--badbg)}
+  .gemea .letra{font:700 4.2rem/1.1 "JetBrains Mono",monospace}
+  .gemea .cod{font:700 1rem "JetBrains Mono",monospace;margin-top:6px}
+  .gemea .rot{font:600 .78rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-top:6px}
+  .gemea.f .rot{color:var(--bad)}
+  .exemplo{display:inline-block;font:700 .72rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:var(--fill);color:var(--tinta);border-radius:999px;padding:.25em .7em;margin-left:.4em;vertical-align:middle}
+
+  /* públicos */
+  .publicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .quem-img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+  .pub h3{font-size:1.15rem;font-weight:800;margin:16px 18px 8px}
+  .pub p{margin:0 18px;color:var(--mut);font-size:.97rem}
+  .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
+  .pub .usa b{color:var(--amb-t)}
+
+  /* passos */
+  .passos{margin-top:34px;display:grid;gap:16px;max-width:860px}
+  .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .passo header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .n{flex:none;width:46px;height:46px;border-radius:12px;background:var(--fill);color:var(--tinta);font:800 1.4rem/46px Sora,sans-serif;text-align:center}
+  .passo h3{font-size:clamp(1.2rem,2.2vw,1.45rem);font-weight:800}
+  .quem{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .tag{display:inline-block;justify-self:start;margin-top:.15em;font:600 .75rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.5em .65em;border-radius:6px;border:1px solid var(--dash);color:var(--txt);white-space:nowrap}
+  .tag.prog{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .tag.ia{background:var(--txt);border-color:var(--txt);color:var(--bg)}
+  .porque{border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.97rem}
+  .porque span{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin-right:.6em}
+
+  /* as 3 respostas: faixa com animação à esquerda */
+  .jeitos-l{display:grid;gap:40px;margin-top:32px}
+  .jeito-l{display:grid;grid-template-columns:400px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid var(--line)}
+  .jl-txt{display:flex;flex-direction:column;gap:12px}
+  .jl-txt .num{font:600 .8rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .jl-txt h3{font-size:1.5rem;font-weight:800}
+  .jl-txt .bom{font-weight:600}
+  .jl-txt .analogia{margin-top:4px}
+  .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+  .chips li{font:600 .78rem Inter,sans-serif;padding:.35em .6em;border-radius:6px;border:1px solid var(--dash)}
+  .scan{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:12px 14px 16px}
+  .scan .ctl{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;font:600 .78rem Sora,sans-serif;color:var(--mut)}
+  .scan .ctl button{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:.25em .7em;font:600 .78rem Sora,sans-serif;cursor:pointer}
+  .scan .lbl{font:600 .72rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:10px 0 6px}
+  .letras{display:flex;flex-wrap:wrap;gap:3px}
+  .lt{position:relative;display:flex;flex-direction:column;align-items:center;min-width:26px}
+  .lt .c{display:block;width:100%;text-align:center;font:700 1.35rem/1.6 "JetBrains Mono",monospace;border:1px solid var(--line);border-radius:6px;background:var(--card);transition:background .25s,border-color .25s,color .25s}
+  .lt .r{font:600 .62rem/1.2 Sora,sans-serif;color:var(--bad);margin-top:4px;min-height:1.6em;text-align:center;opacity:0;transition:opacity .25s;white-space:nowrap}
+  .lt.cur .c{border-color:var(--amb)}
+  .lt.ok .c{color:var(--txt)}
+  .lt.imp .c{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .lt.imp .r{opacity:1}
+  .lt.esp .c{border-color:var(--amb);border-style:dashed}
+  .lt.esp .r{opacity:1;color:var(--mut)}
+  .verdade{font:700 1.05rem "JetBrains Mono",monospace;min-height:1.6em;overflow-wrap:anywhere;opacity:0;transition:opacity .3s}
+  .veredito{margin-top:12px;border-radius:10px;padding:10px 12px;font:700 .95rem Sora,sans-serif;opacity:0;transition:opacity .3s;border:1px solid var(--line)}
+  .veredito.s{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .veredito.a{border-color:var(--amb);border-style:dashed}
+  .veredito.k{border-color:var(--ok);color:var(--ok)}
+  .scan.fim .verdade,.scan.fim .veredito{opacity:1}
+  .tabela-wrap{overflow-x:auto;margin-top:48px;border:1px solid var(--line);border-radius:14px}
+  .tabela{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+  .tabela th,.tabela td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+  .tabela thead th{border-top:none;font:800 .95rem Sora,sans-serif;background:var(--bg2)}
+  .tabela tbody th{font-weight:600;white-space:nowrap}
+
+  /* questões */
+  .questao{margin-top:36px;padding-top:28px;border-top:1px dashed var(--line)}
+  .questao:first-of-type{border-top:none;padding-top:0}
+  .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+  .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+  .bloco h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
+  .bloco p + p{margin-top:12px}
+  .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
+  .msgs{display:grid;gap:10px;margin-top:6px}
+  .msg{background:#1f2c33;color:#e9edef;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:.97rem;max-width:30em}
+  .msg u{color:#53bdeb;text-decoration:underline}
+  .lista{list-style:none;margin:0;padding:0}
+  .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .lista li:first-child{border-top:none}
+  .lista svg{width:18px;height:18px;margin-top:.28em;color:var(--mut)}
+  .lista.sim svg{color:var(--txt)}
+  .lista strong{font-weight:600;display:block}
+  .lista span{color:var(--mut);font-size:.97rem}
+
+  /* começar */
+  .tres{list-style:none;counter-reset:c;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .tres li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+  .tres li::before{content:counter(c);width:34px;height:34px;border-radius:10px;border:1px solid var(--dash);font:800 1rem/32px Sora,sans-serif;text-align:center}
+  .tres p{padding-top:.2em}
+  .pedido{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .pedido-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+  .pedido-barra p{font-size:.95rem;color:var(--mut)}
+  .pedido-barra .btn{min-height:44px;padding:.5em 1.05em}
+  .pedido pre{margin:0;padding:18px;font:400 .9rem/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--txt)}
+  .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+  .cartoes3 h3{font-size:1.05rem;margin-bottom:6px}
+
+  /* vídeos */
+  .video16{margin-top:26px;position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000;max-width:860px}
+  .video16 iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .videos{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:16px;margin-top:26px}
+  .short{margin:0}
+  .short a{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+  .short img{width:100%;height:100%;object-fit:cover;display:block}
+  .short .play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.4rem}
+  .short figcaption{margin-top:10px;font:600 .95rem Sora,sans-serif}
+
+  /* medido */
+  .numeros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+  .numero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .numero b{font:800 2.1rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .numero span{color:var(--mut);font-size:.93rem}
+
+  /* perguntas */
+  .faq{margin-top:26px;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font:600 1.05rem/1.35 Sora,sans-serif}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{padding:0 2px 18px;color:var(--mut);max-width:42em}
+
+  .fecho{text-align:center}
+  .fecho h2{max-width:20em;margin:0 auto}
+  .fecho p{margin:16px auto 0;max-width:30em;font-size:1.1rem}
+  .fecho .cta{justify-content:center;margin-top:22px}
+  .tresv{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin-top:20px;font-size:.95rem}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer a{color:var(--mut)}
+  footer a.inema{color:var(--sky)}
+  .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "bot" "f2" "f1";gap:28px;padding-top:34px;padding-bottom:48px}
+    .publicos{grid-template-columns:1fr}
+    .jeito-l{grid-template-columns:1fr}
+    .duas{grid-template-columns:1fr}
+    .numeros{grid-template-columns:1fr 1fr}
+    .menu{display:none}
+    section{padding:52px 0}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}
+    .cta .btn{flex:1 1 auto}
+    .passo,.bloco{padding:18px}
+    .quem{grid-template-columns:1fr;gap:7px}
+    .n{width:40px;height:40px;line-height:40px;font-size:1.2rem}
+    .videos{grid-template-columns:1fr 1fr;gap:12px}
+    .numeros{grid-template-columns:1fr}
+    .pedido-barra .btn{width:100%}
+    .gemea .letra{font-size:3.2rem}
+    .lt{min-width:22px}
+    .lt .c{font-size:1.1rem}
+  }
+  @media (max-width:640px){
+    .tabela-wrap{position:relative;background:linear-gradient(to left,rgba(250,204,21,.18),transparent 28px) right/28px 100% no-repeat}
+    .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
+  }
+
+  /* cenas (novo-guia.py): base comum; o desenho de cada cena vem do <style> do corpo */
+  .scan [data-at]{opacity:.16;transition:opacity .3s,transform .3s,background .3s,border-color .3s}
+  .scan [data-at].on{opacity:1}
+  .scan .ctl>span{min-width:0}.scan .ctl button{flex:none;min-height:32px}
+  .q-img{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .q-img img{display:block;width:100%;height:100%;object-fit:cover}
+  /* mapa "O que gasta IA" (#custos, D40): no celular cada etapa vira um bloco, para a variável aparecer sem arrastar */
+  #custos .tres-c{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:26px 0}
+  #custos code{overflow-wrap:anywhere}#custos table{width:100%;border-collapse:collapse}
+  @media(max-width:820px){#custos .tres-c{grid-template-columns:1fr}}
+  @media(max-width:540px){#custos table{min-width:0;display:block}#custos tbody,#custos thead{display:block}#custos tr:first-child{display:none}
+    #custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos td{display:block;padding:1px 0;border:0}#custos td:first-child{font-family:Sora;font-weight:800}}
+  .cta .btn{text-align:center}.tresv span{color:var(--mut)}.fonte{font-size:.93rem}
+
+
+/* ===== formato 2.1: soma ao CSS do modelo v2.0. A quantidade de partes é a do projeto ===== */
+:root{--okbg:#10231f}
+body.light{--okbg:#e3f5f0}
+.pular{position:absolute;left:-999px}.pular:focus{left:12px;top:12px;z-index:20;background:var(--fill);color:var(--tinta);padding:10px 16px;border-radius:10px}
+.h2b{margin-top:44px}
+[hidden]:not([hidden=until-found]){display:none!important}
+h4,h5{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.2;letter-spacing:-.01em}
+
+/* mapa: 4 portas */
+.mapa{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:30px}
+.mp{display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;color:var(--txt);text-decoration:none;padding-bottom:18px;transition:border-color .2s}
+.mp:hover{border-color:var(--amb)}
+.mp img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;margin-bottom:6px}
+.mp>span,.mp>b{margin:0 16px}
+.mp-n{font:600 .9rem Sora,sans-serif;color:var(--amb-t)}
+.mp b{font:800 1.1rem/1.25 Sora,sans-serif;letter-spacing:-.01em}
+.mp-d{color:var(--mut);font-size:.95rem;line-height:1.5}
+
+/* trilha presa no topo enquanto se lê os níveis */
+.trilha{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(88px,1fr);overflow-x:auto;scrollbar-width:none;gap:8px;position:sticky;top:0;z-index:6;background:var(--bg);padding:14px 0 10px;margin:30px 0 34px}
+.trilha a{border-top:4px solid var(--line);padding:9px 0;min-height:44px;color:var(--mut);text-decoration:none;font:600 .95rem/1.3 Sora,sans-serif}
+.trilha a.visto{border-color:var(--dash)}
+.trilha a[aria-current]{border-color:var(--fill);color:var(--txt);font-weight:800}
+.trilha a:hover{color:var(--txt)}
+
+.parte{scroll-margin-top:84px}
+.parte+.parte{margin-top:72px}
+.js .parte+.parte{margin-top:0}
+.p-tit{font-size:clamp(1.7rem,4vw,2.6rem);font-weight:800;text-wrap:balance;max-width:18em}
+.p-tit:focus{outline:none}
+.resposta{font-size:clamp(1.15rem,1.9vw,1.35rem);line-height:1.5;max-width:36em;margin:16px 0 34px}
+.resposta b{color:var(--amb-t)}
+body.light .resposta b{background:linear-gradient(transparent 62%,#FACC15 62%)}
+.parte h4{font-size:clamp(1.15rem,2.1vw,1.4rem);font-weight:800}
+
+/* o desenho em que a pessoa mexe */
+.lab{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:clamp(16px,3vw,28px)}
+.lab h4{margin-bottom:18px}
+.op-t{font:600 .95rem Sora,sans-serif;margin-bottom:8px}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.ops button,.chave{font:600 1rem/1.3 Inter,sans-serif;color:var(--txt);background:var(--card);border:1px solid var(--dash);border-radius:10px;padding:10px 15px;min-height:46px;cursor:pointer;text-align:left}
+.ops button:hover,.chave:hover{border-color:var(--amb)}
+.ops button[aria-pressed=true]{border-color:var(--amb);box-shadow:inset 0 0 0 1px var(--amb)}
+body.light .ops button[aria-pressed=true]{background:var(--dica)}
+.chave{display:inline-flex;align-items:center;gap:12px;margin-top:14px}
+.chave i{flex:none;width:46px;height:26px;border-radius:99px;background:var(--dash);position:relative;transition:background .2s}
+.chave i::after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform .2s}
+.chave[aria-pressed=true] i{background:var(--ok)}
+.chave[aria-pressed=true] i::after{transform:translateX(20px)}
+[data-conta][aria-pressed=true] i{background:var(--bad)}
+.chaves{display:flex;flex-wrap:wrap;gap:8px}.chaves .chave{margin:0}
+.cx,.lugar{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;min-width:0;transition:border-color .25s,background .25s}
+.cx h5,.lugar h5{font-size:1rem;margin-bottom:10px}
+.cx small{display:block;color:var(--mut);font-size:.95rem;line-height:1.5;margin-top:8px}
+.moral{margin-top:18px;font-weight:600;font-size:1.08rem;min-height:3.2em;max-width:40em}
+.mini{color:var(--mut);font-size:.93rem;margin-top:16px}
+
+.dois{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+.lugar ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.lugar li{border:1px solid var(--line);border-radius:10px;padding:10px 13px;transition:opacity .25s}
+.lugar.com li{border-color:var(--ok);background:var(--okbg)}
+.fechada .emp{border-color:var(--bad);background:var(--badbg)}
+.fechada .emp li{text-decoration:line-through;color:var(--mut);border-style:dashed}
+.fechada .emp h5::after{content:" · " attr(data-fechada);color:var(--bad)}
+
+.cena{display:grid;grid-template-columns:minmax(0,1fr) 64px minmax(0,1fr);margin-top:20px}
+.arq{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 10px;border:1px solid var(--line);border-radius:10px;padding:10px 13px;font:500 .95rem/1.4 "JetBrains Mono",monospace;color:var(--mut)}
+.arq+.arq{margin-top:8px}
+.arq span{font:600 .93rem/1.4 Inter,sans-serif}
+.arq.lido{border-color:var(--ok);background:var(--okbg);color:var(--txt)}.arq.lido span{color:var(--ok)}
+.arq.sumiu{border-style:dashed}
+.fio{display:grid;place-items:center}
+.fio i{display:block;width:100%;height:4px;background:var(--ok)}
+.corta .fio i{background:repeating-linear-gradient(90deg,var(--bad) 0 8px,transparent 8px 16px)}
+.fala{border:1px solid var(--ok);background:var(--okbg);border-radius:12px;padding:13px 15px}
+.corta .fala{border-color:var(--bad);background:var(--badbg)}
+
+.rota{display:grid;grid-template-columns:minmax(0,.7fr) 64px minmax(0,1.15fr) minmax(0,1.15fr);margin-top:20px}
+.rota .roda{border-color:var(--ok);background:var(--okbg)}
+.rota .criou{margin-left:14px;border-style:dashed}
+.rota .criou.igual{border-style:solid;border-color:var(--ok);background:var(--okbg)}
+.gr{font:800 1.2rem/1.25 Sora,sans-serif}
+.fichinha{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:22px 0 0}
+.fichinha dt{font:600 .95rem Sora,sans-serif;color:var(--mut)}
+.fichinha dd{margin:4px 0 0;font-weight:500}
+
+.fila{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.fila li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;display:grid;gap:4px;align-content:start;min-height:92px}
+.fila b{font:800 1rem Sora,sans-serif}
+.fila .sim{border-color:var(--ok);background:var(--okbg)}
+.fila .nao{border-color:var(--bad);background:var(--badbg)}
+.fila .pula{border-style:dashed;color:var(--mut)}
+
+/* faça */
+.faca-t{margin:48px 0 16px}
+.faz{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.faz li{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faz li>div{padding:16px 18px;min-width:0}
+.faz li>div+div{border-left:1px solid var(--line)}
+.faz h5{font-size:.95rem;font-weight:600;color:var(--mut);margin-bottom:6px;letter-spacing:0}
+.faz li>div:first-child h5{color:var(--amb-t)}
+main code{font-size:.88em;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:.1em .4em;overflow-wrap:anywhere;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+
+.quiz{margin-top:48px}
+.quiz>p{margin:10px 0 14px;max-width:42em}
+.quiz .dito{margin:12px 0 0;min-height:1.6em;font-weight:600}
+.quiz [data-r=certo]{border-color:var(--ok);background:var(--okbg)}
+.quiz [data-r=errado]{border-color:var(--bad);background:var(--badbg)}
+
+.fundo{margin-top:40px}
+.fundo h4{margin-bottom:12px}
+.fundo details,.dobras details{border-top:1px solid var(--line)}
+.fundo details:last-child{border-bottom:1px solid var(--line)}
+.dobras{margin-top:34px}
+.fundo summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 2px;min-height:48px;font:600 1.02rem/1.35 Sora,sans-serif}
+.fundo summary::-webkit-details-marker{display:none}
+.fundo summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+.fundo details[open] summary::after{content:"\2212"}
+.fundo details>p{padding:0 2px 18px;max-width:44em}
+.fundo .tabela-wrap,.lado .tabela-wrap{margin:4px 0 16px}
+.fundo .tabela{min-width:0}
+.dobras details>p,.dobras details>.duas{margin:0 0 20px;padding:0 2px;color:var(--txt);max-width:none}
+.dobras details[id]{scroll-margin-top:20px}
+.guarde{margin-top:26px;border:2px solid var(--fill);border-radius:14px;padding:18px 22px;font:600 clamp(1.1rem,2vw,1.3rem)/1.4 Sora,sans-serif}
+.guarde span{display:block;font-size:.95rem;color:var(--amb-t);margin-bottom:4px}
+.passa{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.lado{margin-top:76px}.lado h3{font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800;margin-bottom:16px}
+.questao{margin-top:0;padding-top:24px;border-top:1px solid var(--line)}
+.questao .q-tit{font-size:1.25rem;margin-bottom:14px}
+
+@media(max-width:900px){
+  .mapa{grid-template-columns:1fr 1fr}
+  .faz li{grid-template-columns:1fr}
+  .faz li>div+div{border-left:0;border-top:1px solid var(--line)}
+  .faz li>div{padding:13px 18px}
+}
+@media(max-width:680px){
+  .mapa{grid-template-columns:1fr;gap:12px}
+  .mp{display:grid;grid-template-columns:112px minmax(0,1fr);grid-template-rows:auto auto 1fr;gap:4px 14px;padding:0}
+  .mp img{grid-row:1/4;height:100%;aspect-ratio:auto;margin:0}
+  .mp>span,.mp>b{margin:0 14px 0 0}.mp-n{padding-top:14px}.mp-d{padding-bottom:14px}
+  .cena,.rota{grid-template-columns:1fr}
+  .fio{height:30px}.fio i{width:4px;height:100%}
+  .corta .fio i{background:repeating-linear-gradient(0deg,var(--bad) 0 8px,transparent 8px 16px)}
+  .rota .criou{margin:10px 0 0}
+  .dois{grid-template-columns:1fr}
+  .fichinha{grid-template-columns:1fr;gap:12px}
+  .fila{grid-template-columns:1fr;gap:8px}.fila li{grid-template-columns:84px minmax(0,1fr);min-height:0}
+  .trilha a{font-size:.875rem}
+  .ops button{flex:1 1 auto}
+  .passa .btn{flex:1 1 100%}
+}
+@media(max-width:400px){.trilha{gap:5px}.trilha a{font-size:.8125rem;letter-spacing:-.02em}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{.parte[hidden]{display:block!important}.trilha,.passa{display:none}}
+.antes{margin:0 0 16px;max-width:46em;color:var(--mut)}.antes b{color:var(--txt)}
+@media(max-width:640px){.tabela.empilha{min-width:0;display:block}.empilha thead{display:none}.empilha tbody,.empilha tr,.empilha th,.empilha td{display:block}
+.empilha tr{padding:14px 16px;border-top:1px solid var(--line)}.empilha tr:first-child{border-top:0}.tabela.empilha th{border:0;padding:0 0 6px;font:800 1.1rem Sora,sans-serif}.tabela.empilha td{border:0;padding:3px 0}
+.empilha td::before{content:attr(data-c) ": ";color:var(--mut)}.lado .tabela-wrap::before{display:none}.lado .tabela-wrap{background:none}}
+.bloco.questao,.bloco.questao:first-of-type{padding:24px;border:1px solid var(--line)}
+#comecar>.antes{margin:18px 0 0;max-width:40em}
+@media(max-width:480px){.bloco.questao,.bloco.questao:first-of-type{padding:18px}}
+
+/* ===== v2.1 (25/12/2026): cor de sempre: preto e amarelo; quem traz cor são as imagens ===== */
+body{--cor:var(--amb-t);--corf:var(--fill)}
+.mp-n{color:var(--cor)}.mp:hover{border-color:var(--corf)}
+.trilha a.cor1,.trilha a.cor2,.trilha a.cor3,.trilha a.cor4{border-top-width:5px}
+.trilha a[aria-current]{border-color:var(--corf);color:var(--cor)}
+.p-topo{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(20px,4vw,48px);align-items:center;margin-bottom:34px}
+.p-topo figure{margin:0}.p-topo img{display:block;width:100%;height:auto;border-radius:16px}
+.p-topo .resposta{margin-bottom:0}
+.parte .resposta b{color:var(--cor)}body.light .parte .resposta b{background:none}
+.lab .ops button[aria-pressed=true]{border-color:var(--corf);box-shadow:inset 0 0 0 1px var(--corf)}
+.faca-cab{margin:64px 0 18px;padding-top:44px;border-top:1px solid var(--line)}
+.faca-cab .kicker{color:var(--cor);border-color:var(--corf)}
+.faca-cab .faca-t{margin:0;font-size:clamp(1.5rem,3.2vw,2.1rem);text-wrap:balance}
+.faz li>div:first-child h5{color:var(--cor)}
+.parte .guarde{border-color:var(--corf)}.parte .guarde span{color:var(--cor)}
+.lado tr[class^=cor] th{color:var(--cor)}
+#passos .passos{grid-template-columns:repeat(2,minmax(0,1fr));max-width:none}
+#passos .passo{display:flex;flex-direction:column}#passos .passo .porque{margin-bottom:16px}
+#passos .passo .ir{margin-top:auto;align-self:flex-start;font:600 1rem Sora,sans-serif;color:var(--cor);text-underline-offset:4px;min-height:44px;display:flex;align-items:center}
+.onde{margin-top:24px}
+@media(max-width:900px){.p-topo{grid-template-columns:1fr}#passos .passos{grid-template-columns:1fr}}
+@media(max-width:680px){.faca-cab{margin-top:44px;padding-top:32px}}
+
+.q-foto{display:block;width:calc(100% + 48px);max-width:none;height:auto;aspect-ratio:16/8;object-fit:cover;margin:-24px -24px 22px;border-radius:13px 13px 0 0}
+.kit-foto{margin:0 0 34px}.kit-foto img{display:block;width:100%;height:auto;aspect-ratio:16/7;object-fit:cover;border-radius:16px}
+@media(max-width:480px){.q-foto{width:calc(100% + 36px);margin:-18px -18px 18px}}
+
+.faca-cab{scroll-margin-top:64px}
+@media(max-width:900px){.topo .menu{display:flex;order:9;flex:1 0 100%;flex-wrap:nowrap;overflow-x:auto;gap:8px;padding:2px 0 10px;scrollbar-width:none}
+.topo .menu a{white-space:nowrap;border:1px solid var(--line);border-radius:99px;padding:9px 14px;color:var(--txt)}}
+@media(max-width:540px){#custos td[data-c]::before{content:attr(data-c) ": ";color:var(--mut)}#custos td{color:var(--txt)}}
+
+.sub+.parte .p-topo{margin-top:34px}
+/* desenho pronto: .ops[data-grupo] com botões data-ver, e um [data-caso] para cada combinação */
+.lab [data-grupo]+[data-grupo]{margin-top:10px}.lab [data-caso]{margin-top:18px}.lab [data-caso] p{margin:8px 0 0;max-width:42em}
+
+#carta p{margin:14px 0}#carta h3{margin:34px 0 8px}
+</style>
+</head>
+<body>
+<a class="pular" href="#conteudo">Saltar al contenido</a>
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="logo" href="#top">🚀 Visión 2027</a>
+    <span class="sep" aria-hidden="true">|</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Secciones"><a href="#carta">La carta</a><a href="#quem">Por dónde empezar</a><a href="#passos">Cómo hacerlo</a><a href="#jeitos">3 preguntas</a><a href="#quanto-custa">Cuánto cuesta</a><a href="#comecar">Empieza ya</a></nav>
+  <span class="lang" aria-label="Idioma"><a href="../">PT</a><a href="../en/">EN</a><a class="on" aria-current="true" href="./">ES</a></span>
+</div></div>
+
+<header class="hero" id="top"><div class="wrap">
+<div class="h-top">
+<h1>
+<span class="marcao"><span class="nm">Visión 2027</span> <span class="esp">la carta de Nei Maldaner</span></span><span class="vh">: </span>
+<span class="manchete"><span class="l">2027 va a acelerar.</span> <span class="l">¿Vas a dormir?</span> <span class="l">¿O vas a probar?</span></span>
+</h1>
+<p class="lead">En 2027 el INEMA.VIP de Telegram cerrará y el contenido seguirá en INEMA.PRO. Aquí tienes la carta completa, la IA que usó INEMA y la escalera para que encuentres tu próximo escalón.</p>
+</div>
+<figure class="f2"><img alt="Banner Visión 2027: ¿vas a dormir o vas a probar?" height="788" src="../assets/banner-es.jpg" width="1400"/></figure>
+<div class="h-bot">
+<div class="cta">
+<a class="btn" href="#comecar">Descubrir mi escalón</a>
+<a class="btn ghost" href="#carta">Leer la carta</a>
+</div>
+<ul class="fatos">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Gratis para leer, directo en internet.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>INEMA usó 40,7 mil millones de tokens de IA en 30 días.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Siete escalones, del chat al sistema que mejora solo.</span></li>
+</ul>
+</div>
+<figure class="f1"><img alt="Escena inicial con una laptop y barras doradas" height="733" src="../assets/hero.jpg" width="1100"/></figure>
+</div></header>
+
+<main id="conteudo">
+
+<section id="resumo"><div class="wrap"><div class="col">
+<p class="kicker">Para qué sirve esta guía</p>
+<p class="frase"><strong>Quieres saber qué cambia en INEMA en 2027 y cómo llegar con preparación.</strong> Esta guía gratuita trae tres cosas:</p>
+<ul class="tres-j">
+<li>la carta completa de Nei Maldaner;</li>
+<li>la cifra de diciembre: cuánta IA usó INEMA y cuánto valdría eso en la API;</li>
+<li>la escalera de autonomía, para que elijas el siguiente escalón.</li>
+</ul>
+<p class="mut">No necesitas programar para leer ni para empezar.</p>
+<h2 style="margin-top:44px">Qué es la escalera de autonomía</h2>
+<p class="sub">Es una forma de decir cuánto hace ya la IA sin ti: en el primer escalón solo preguntas; en los últimos, el sistema trabaja y propone mejoras. AL viene del inglés <i>autonomy level</i>, nivel de autonomía.</p>
+<p class="analogia"><b>Como en el día a día:</b> aprender a manejar. Primero con alguien al lado, después sin compañía por el barrio y solo entonces en la carretera.</p>
+</div></div></section>
+
+<section id="carta"><div class="wrap"><div class="col">
+<p class="kicker">La carta</p>
+<h2>Y tú, ¿estás listo para 2027?</h2>
+<p class="sub">Sí, en 2027 <strong>se cerrará el INEMA.VIP de Telegram.</strong></p>
+<p>Hoy, todo nuestro contenido ya está disponible en <a href="https://inema.pro" target="_blank" rel="noopener">INEMA.PRO</a>. Cada día, todo lo que producimos se comparte en INEMA.CLUB, en el VIP y en el PRO.</p>
+<p>En el PRO podemos acceder fácilmente a los contenidos desde cualquier lugar. Incluso podemos usar la propia IA para encontrar las soluciones y los proyectos que buscamos.</p>
+<p>La tecnología nos facilita cada vez más el día a día. Por eso, creo que la gran diferencia ya no está en el conocimiento acumulado, sino en <strong>la capacidad de preguntar, cuestionar y experimentar.</strong></p>
+<p>Y eso está dentro de cada uno de nosotros.</p>
+<p>Soy de los que cuestionan todo por naturaleza. Todos los días les doy muchísimas instrucciones a las inteligencias artificiales. Ellas producen para mí y para todos los que quieran aprovechar los proyectos que muchas veces pasé la noche desarrollando y probando.</p>
+<p>Solo en este mes de diciembre, consumí <strong>40 mil millones de tokens.</strong></p>
+<p>Según mis cálculos, eso serían unos US$ 30 mil al mes si pagara directamente por las API. Algo cercano a <strong>R$ 170 mil en un solo mes.</strong> <a href="https://www.bcb.gov.br/estabilidadefinanceira/cotacoesmoedas?codigoMoeda=220&amp;fimPeriodo=12-31-2026&amp;inicioPeriodo=12-22-2026&amp;ptax_site_page=1&amp;textoDica=divida" target="_blank" rel="noopener">bcb.gov.br</a></p>
+<p>Y comparto con ustedes los resultados de esos experimentos.</p>
+<h3>¿Y qué pasará en 2027?</h3>
+<p>No sé si ya llegaste al AL5 de nuestra escalera de autonomía. Si todavía no llegaste, ya tenemos disponible el contenido que necesitas para llegar.</p>
+<ul class="lista sim">
+<li><div><strong>AL1 — Chat.</strong><span>Aprende a preguntar y explorar posibilidades.</span></div></li>
+<li><div><strong>AL2 — Agentes.</strong><span>Empieza a delegar tareas y trabajos.</span></div></li>
+<li><div><strong>AL3 — Construcción.</strong><span>Avanza a la terminal y crea tus propios sistemas, motores y flujos de trabajo. Prueba, prueba y prueba mucho.</span></div></li>
+<li><div><strong>AL4 — Autonomía supervisada.</strong><span>Deja que tus sistemas trabajen por su cuenta y concéntrate en revisar y validar los resultados.</span></div></li>
+<li><div><strong>AL5 — Autonomía operativa.</strong><span>Después de diez días de buenos resultados, con estabilidad y mecanismos de control, ya puedes empezar a evaluar si ese sistema está listo para trabajar solo.</span></div></li>
+</ul>
+<p>Cuando llegues ahí, te sobrará tiempo para hacer muchas cosas.</p>
+<p>Y, si quieres, podrás avanzar con nosotros a los siguientes niveles que estamos desarrollando.</p>
+<ul class="lista sim">
+<li><div><strong>AL6 — Mejora continua.</strong><span>Los propios sistemas observan cómo funcionan, detectan problemas, descubren oportunidades y proponen mejoras para que las apruebes.</span></div></li>
+<li><div><strong>AL7 — Automejora.</strong><span>Los sistemas ganan autonomía para implementar, probar, validar e incorporar sus propias mejoras, dentro de los límites establecidos y con formas de revertir los cambios.</span></div></li>
+</ul>
+<p>Imagina decenas o cientos de sistemas trabajando para ti y evolucionando mientras te dedicas a otras actividades.</p>
+<h3>¿Dormir o probar?</h3>
+<p>En 2027, todo debería acelerarse aún más.</p>
+<p>Hasta existe la teoría de que tal vez sea mejor irse a dormir, porque, cuando despiertes, la inteligencia artificial ya habrá resuelto lo que pasaste la noche intentando aprender.</p>
+<p>Tal vez tengan razón.</p>
+<p>Yo, en lo personal, sigo probando. 😂</p>
+<p>Las oportunidades van a surgir a una velocidad impresionante. Y cuando aparezcan, es bueno que estés preparado.</p>
+<p>O, por lo menos, descansado.</p>
+<p>Les deseo mucho éxito a todos en 2027. Para eso seguimos aquí, compartiendo nuestras experiencias, nuestros errores, nuestros aciertos y nuestros proyectos.</p>
+<p>🚀 <a href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a><br>🚀 <a href="https://inema.pro" target="_blank" rel="noopener">INEMA.PRO</a><br>🚀 Nuestras inmersiones presenciales.</p>
+<p>Todavía tenemos mucho por descubrir, construir y experimentar juntos.</p>
+<p><strong>Y tú, en 2027, ¿vas a dormir o vas a probar?</strong></p>
+<p><em>Nei Maldaner</em></p>
+</div></div></section>
+
+<section id="quem"><div class="wrap">
+<p class="kicker">Por dónde empezar</p>
+<h2>Elige la frase que va contigo</h2>
+<p class="sub">Son tres partes; empieza por cualquiera.</p>
+<div class="mapa">
+<a class="mp" href="#parte-1"><img alt="Persona frente a la computadora" height="507" loading="lazy" src="../assets/quem-1.jpg" width="760"><span class="mp-n">1 · Qué cambia</span><b>“Estoy en el VIP. ¿Y ahora?”</b><span class="mp-d">Quieres saber dónde va a estar el contenido.</span></a>
+<a class="mp" href="#parte-2"><img alt="Persona mirando números en la laptop" height="507" loading="lazy" src="../assets/quem-2.jpg" width="760"><span class="mp-n">2 · El número</span><b>“¿40 mil millones de tokens? ¿Para qué?”</b><span class="mp-d">Quieres entender el tamaño del experimento.</span></a>
+<a class="mp" href="#parte-3"><img alt="Persona siguiendo el trabajo en la pantalla" height="507" loading="lazy" src="../assets/quem-3.jpg" width="760"><span class="mp-n">3 · La escalera</span><b>“Todavía solo converso con la IA.”</b><span class="mp-d">Quieres subir un escalón en 2027.</span></a>
+</div>
+</div></section>
+
+<section id="passos"><div class="wrap">
+<figure class="largo topo-sec"><img alt="Banner con los temas sobre el uso de IA de INEMA" height="788" loading="lazy" src="../assets/banner-grade-es.jpg" width="1400"/></figure>
+<hr class="risco"/>
+<p class="kicker">Cómo hacerlo</p>
+<h2>Cómo llegar con preparación a 2027, en 3 pasos</h2>
+<p class="sub">Un paso a la vez, con una tarea tuya.</p>
+<div class="passos">
+<article class="passo">
+<header><span class="n">1</span><h3>Entras donde está el contenido</h3></header>
+<div class="quem"><span class="tag">Tú</span><p>Abre INEMA.PRO e INEMA.CLUB y guarda las dos direcciones.</p></div>
+<p class="porque"><span>Por qué</span> El VIP de Telegram se cerrará en 2027.</p>
+<a class="ir" href="#parte-1">Hacerlo ahora, en la parte 1</a></article>
+<article class="passo">
+<header><span class="n">2</span><h3>Descubres en qué nivel estás</h3></header>
+<div class="quem"><span class="tag">Tú</span><p>Pega la instrucción de esta página en tu IA y responde las preguntas sobre una tarea que se repite.</p></div>
+<p class="porque"><span>Por qué</span> El siguiente nivel depende de cómo haces hoy la tarea.</p>
+<a class="ir" href="#parte-3">Hacerlo ahora, en la parte 3</a></article>
+<article class="passo">
+<header><span class="n">3</span><h3>Pruebas y mides</h3></header>
+<div class="quem"><span class="tag prog">La IA</span><p>Hace la tarea mientras revisas cada resultado.</p></div>
+<div class="quem"><span class="tag">Tú</span><p>Anotas lo que salió bien y lo que tuviste que corregir.</p></div>
+<p class="porque"><span>Por qué</span> Solo se le da libertad a la IA después de varios buenos resultados.</p>
+<a class="ir" href="#parte-2">Ver cuánto probó INEMA, en la parte 2</a></article>
+</div>
+</div></section>
+
+<section id="jeitos"><div class="wrap">
+<p class="kicker">Las 3 preguntas</p>
+<h2>¿Qué cambia, cuánto se probó y dónde estás?</h2>
+<p class="sub">Como en un viaje: saber el destino, ver el camino ya recorrido y encontrar tu punto en el mapa.</p>
+<nav class="trilha" aria-label="Las 3 preguntas"><a href="#parte-1">1. Qué cambia</a><a href="#parte-2">2. El número</a><a href="#parte-3">3. La escalera</a></nav>
+
+<article class="parte" id="parte-1" aria-labelledby="p1h">
+<div class="p-topo"><div>
+<h3 class="p-tit" id="p1h">¿Qué pasa con INEMA.VIP?</h3>
+<p class="resposta">El <b>VIP de Telegram se cerrará en 2027</b>. Todo el contenido ya está en INEMA.PRO, y lo que se produce cada día se sigue compartiendo.</p>
+</div><figure><img alt="Ilustración de la parte sobre lo que cambia" height="505" loading="lazy" src="../assets/parte-1.jpg" width="900"></figure></div>
+<div class="lab">
+<h4>Elige dónde buscar y mira lo que encuentras</h4>
+<div class="ops" data-grupo role="group" aria-label="Dónde buscar"><button type="button" data-ver="a">INEMA.PRO</button><button type="button" data-ver="b">INEMA.CLUB</button></div>
+<div aria-live="polite">
+<div class="cx" data-caso="a"><h5>Los contenidos, desde cualquier lugar</h5><p>En el PRO puedes usar tu propia IA para encontrar soluciones y proyectos.</p></div>
+<div class="cx" data-caso="b"><h5>Lo que se publica cada día</h5><p>El CLUB es abierto y gratuito, directo en internet.</p></div>
+</div>
+</div>
+<div class="faca-cab"><p class="kicker">Cómo hacerlo</p>
+<h4 class="faca-t">Salir de aquí sabiendo dónde buscar</h4></div>
+<ol class="faz">
+<li><div><h5>Tú haces</h5><p>Abre <a href="https://inema.pro" target="_blank" rel="noopener">inema.pro</a> y busca un tema que te interese.</p></div><div><h5>Aparece</h5><p>El portal con los contenidos de INEMA.</p></div><div><h5>Si algo falla</h5><p>Si no tienes acceso al PRO, empieza por <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>.</p></div></li>
+</ol>
+<div class="quiz"><h4>Comprueba si quedó claro</h4>
+<p>Ana solo sigue a INEMA por el VIP de Telegram. ¿Qué hace antes de que avance 2027?</p>
+<div class="ops"><button type="button" data-q="ok|Correcto. El contenido ya está en el PRO, así que puede acostumbrarse desde ahora.">Empieza a usar el PRO y el CLUB</button><button type="button" data-q="El VIP de Telegram se cerrará.">Espera: el VIP continúa</button><button type="button" data-q="La carta dice que el contenido ya está en el PRO.">Se rinde, el contenido va a desaparecer</button></div>
+<p class="dito" aria-live="polite"></p></div>
+<div class="fundo"><h4>Más a fondo</h4>
+<details><summary>¿Qué día cierra el VIP?</summary><p>La carta dice que será en 2027 y no indica el día.</p></details>
+</div>
+<p class="analogia"><b>Como en el día a día:</b> la tienda avisa que una puerta se va a cerrar. La mercancía sigue adentro; cambia por dónde entras.</p>
+<p class="guarde"><span>Recuerda esto</span> El VIP de Telegram cierra en 2027; el contenido está en el PRO.</p>
+</article>
+
+<article class="parte" id="parte-2" aria-labelledby="p2h">
+<div class="p-topo"><div>
+<h3 class="p-tit" id="p2h">¿Qué son 40 mil millones de tokens?</h3>
+<p class="resposta">Los tokens son los pedacitos de palabras que la IA lee y escribe. Del 26/11 al 25/12, INEMA usó <b>40,7 mil millones</b>; en la API, que se cobra por uso, serían <b>US$ 29 mil</b>. Es una comparación, no la factura: el uso es por suscripción.</p>
+</div><figure><img alt="Ilustración de la parte sobre el uso de IA" height="505" loading="lazy" src="../assets/parte-2.jpg" width="900"></figure></div>
+<div class="lab">
+<h4>Elige el período y mira cuánto se usó</h4>
+<div class="ops" data-grupo role="group" aria-label="Período"><button type="button" data-ver="a">26/11 al 25/12</button><button type="button" data-ver="b">27/10 al 25/11</button></div>
+<div aria-live="polite">
+<div class="cx" data-caso="a"><h5>40,7 mil millones · US$ 29.216</h5><p>Cerca de R$ 165.886, con el dólar del 24 de diciembre de 2026.</p></div>
+<div class="cx" data-caso="b"><h5>25,6 mil millones · US$ 15.617</h5><p>Los 30 días anteriores, para comparar.</p></div>
+</div>
+</div>
+<div class="faca-cab"><p class="kicker">Cómo hacerlo</p>
+<h4 class="faca-t">Mide tu propio uso</h4></div>
+<ol class="faz">
+<li><div><h5>Tú haces</h5><p>Abres la <a href="https://inematds.github.io/40bilhoes/guia/es/" target="_blank" rel="noopener">guía 40 Bilhões</a> y copias de ahí la instrucción.</p></div><div><h5>Aparece</h5><p>Cuánto usaste Claude Code y Codex en tu computadora.</p></div><div><h5>Si algo sale mal</h5><p>Quien solo chatea en el sitio web no tiene ese registro en la computadora.</p></div></li>
+</ol>
+<div class="quiz"><h4>Comprueba si quedó claro</h4>
+<p>Beto leyó "US$ 29 mil" y pensó que INEMA pagó eso. ¿Qué le dirías?</p>
+<div class="ops"><button type="button" data-q="ok|Correcto. El uso es por suscripción; la cifra muestra cuánto sería por la API.">Es lo que costaría en la API, no lo que se pagó</button><button type="button" data-q="El uso es por suscripción, no por API.">Es la factura de diciembre</button><button type="button" data-q="No es una cuenta de ahorro; es una comparación con el precio de lista.">Es dinero que entró</button></div>
+<p class="dito" aria-live="polite"></p></div>
+<div class="fundo"><h4>Más a fondo</h4>
+<details><summary>¿Por qué tantos tokens?</summary><p>El 94% es la IA releyendo su propia conversación en cada respuesta, la parte más barata. El <a href="https://github.com/inematds/40bilhoes/blob/main/METODO.md" target="_blank" rel="noopener">método de medición</a> está abierto.</p></details>
+</div>
+<p class="analogia"><b>Como en el día a día:</b> es como decir cuánto habría costado en taxi el recorrido que hiciste con un pase mensual.</p>
+<p class="guarde"><span>Recuerda esto</span> El número muestra cuánto se experimentó, no cuánto se pagó.</p>
+</article>
+
+<article class="parte" id="parte-3" aria-labelledby="p3h">
+<div class="p-topo"><div>
+<h3 class="p-tit" id="p3h">¿En qué escalón estás?</h3>
+<p class="resposta">Mira <b>una tarea</b> tuya: ¿solo preguntas, ya delegas, armas el flujo o solo revisas lo que quedó listo? El siguiente escalón es el paso de 2027.</p>
+</div><figure><img alt="Ilustración de la parte sobre la escalera de autonomía" height="505" loading="lazy" src="../assets/parte-3.jpg" width="900"></figure></div>
+<div class="lab">
+<h4>Elige lo que haces hoy y mira el siguiente paso</h4>
+<div class="ops" data-grupo role="group" aria-label="Lo que haces hoy"><button type="button" data-ver="a">Solo pregunto</button><button type="button" data-ver="b">Ya delego tareas</button><button type="button" data-ver="c">Ya armo flujos</button></div>
+<div aria-live="polite">
+<div class="cx" data-caso="a"><h5>AL1: el siguiente es AL2</h5><p>Elige una tarea repetida y delégala a un agente, revisando todo.</p></div>
+<div class="cx" data-caso="b"><h5>AL2: el siguiente es AL3</h5><p>Pasa a la terminal y convierte la tarea en un flujo tuyo.</p></div>
+<div class="cx" data-caso="c"><h5>AL3: el siguiente es AL4</h5><p>Deja que el sistema trabaje y concéntrate en validar el resultado.</p></div>
+</div>
+</div>
+<div class="faca-cab"><p class="kicker">Cómo hacerlo</p>
+<h4 class="faca-t">Encuentra tu escalón con tu IA</h4></div>
+<ol class="faz">
+<li><div><h5>Tú le pides a la IA</h5><p>El texto listo de la sección <a href="#comecar">Empieza ahora</a>.</p></div><div><h5>Aparece</h5><p>Preguntas sobre una tarea tuya y, después, el escalón probable.</p></div><div><h5>Si sale mal</h5><p>Si la respuesta es genérica, cuenta un ejemplo real de la tarea.</p></div></li>
+</ol>
+<div class="quiz"><h4>Comprueba si quedó claro</h4>
+<p>El sistema de Caio acertó dos días seguidos. ¿Ya puede funcionar solo?</p>
+<div class="ops"><button type="button" data-q="ok|Correcto. La carta pide diez días de buenos resultados, estabilidad y control antes de evaluar.">Todavía no: falta seguimiento y control</button><button type="button" data-q="Dos días es poco: la carta habla de diez, con estabilidad y control.">Sí, acertó dos veces</button><button type="button" data-q="Sí puede, después de diez días buenos y con control.">Nunca puede</button></div>
+<p class="dito" aria-live="polite"></p></div>
+<div class="fundo"><h4>Más a fondo</h4>
+<details><summary>¿Dónde está el contenido de cada escalón?</summary><p>De AL1 a AL5 en la guía <a href="https://inematds.github.io/niveis-autonomia/guia/" target="_blank" rel="noopener">Niveles de autonomía</a>; AL6 en <a href="https://inematds.github.io/controle-al6/guia/" target="_blank" rel="noopener">Control AL6</a>. AL7 es uno de los próximos niveles en desarrollo. Las guías se abren en portugués.</p></details>
+</div>
+<p class="analogia"><b>Como en el día a día:</b> enseñar a alguien nuevo en el trabajo: primero responde dudas, después hacen la tarea juntos y solo entonces la hace sin ayuda.</p>
+<p class="guarde"><span>Recuerda esto</span> Sube un escalón por tarea, después de ver que funcionó.</p>
+</article>
+
+<div class="lado"><h3>Las 3 partes lado a lado</h3>
+<div class="tabela-wrap"><table class="tabela empilha"><thead><tr><th>Parte</th><th>Lo que descubres</th><th>Lo que haces ahora</th></tr></thead><tbody>
+<tr><th>1 · Lo que cambia</th><td data-c="Lo que descubres">dónde está el contenido</td><td data-c="Lo que haces ahora">abres PRO y CLUB</td></tr>
+<tr><th>2 · El número</th><td data-c="Lo que descubres">el tamaño del experimento</td><td data-c="Lo que haces ahora">mides tu uso</td></tr>
+<tr><th>3 · La escalera</th><td data-c="Lo que descubres">tu escalón</td><td data-c="Lo que haces ahora">eliges el siguiente</td></tr>
+</tbody></table></div></div>
+</div></section>
+
+<section id="importantes"><div class="wrap">
+<p class="kicker">Cuestiones importantes</p>
+<h2>Dos preguntas antes de acelerar</h2>
+<div class="questao">
+<h3 class="q-tit">1 ¿No es mejor esperar a que la IA lo resuelva?</h3>
+<p class="sub">La carta plantea esa teoría y no la descarta. Nei elige seguir probando.</p>
+<div class="duas">
+<div class="bloco"><h3>Quien espera</h3><p>Descansa, y eso también vale.</p></div>
+<div class="bloco"><h3>Quien prueba</h3><p>Ya sabe pedir y revisar cuando aparece la oportunidad.</p></div>
+</div>
+<p class="analogia"><b>Como en el día a día:</b> nadie aprende a nadar solo esperando un salvavidas mejor.</p>
+</div>
+<div class="questao">
+<h3 class="q-tit">2 ¿Autonomía significa dejar todo en manos de la IA?</h3>
+<p class="sub">No. Del AL4 al AL7 siempre hay revisión, un límite o una forma de volver atrás.</p>
+<div class="duas">
+<div class="bloco"><h3>Antes de soltar</h3><ul class="lista sim"><li><div><strong>Buenos resultados repetidos</strong><span>la carta habla de diez días.</span></div></li><li><div><strong>Control</strong><span>tú decides qué puede hacer el sistema.</span></div></li></ul></div>
+<div class="bloco"><h3>Lo que no se entrega</h3><ul class="lista"><li><div><strong>El poder de cambiar las reglas</strong><span>es la idea del Control AL6.</span></div></li><li><div><strong>Cambios sin vuelta atrás</strong><span>el AL7 exige que se puedan revertir.</span></div></li></ul></div>
+</div>
+<p class="analogia"><b>Como en el día a día:</b> el piloto automático vuela, pero hay gente en la cabina y un botón para apagarlo.</p>
+</div>
+</div></section>
+
+<!-- SEM-IA: a página é para ler; não roda IA nem API -->
+
+<section id="quanto-custa"><div class="wrap">
+<p class="kicker">Cuánto cuesta</p>
+<h2>Qué es gratis y qué necesitas tener</h2>
+<p class="sub">Leer esta página y lo que está en INEMA.CLUB es gratis. El acceso a PRO y las inmersiones presenciales tienen sus propias condiciones, que la carta no informa: consúltalas en <a href="https://inema.pro" target="_blank" rel="noopener">inema.pro</a>. Para la instrucción lista, usas la IA que ya tengas, dentro del límite de tu plan.</p>
+</div></section>
+
+<section id="precisa"><div class="wrap">
+<p class="kicker">Antes de empezar</p>
+<h2>Lo que necesitas tener y lo que la guía no promete</h2>
+<div class="duas">
+<div class="bloco"><h3>Necesitas</h3><ul class="lista sim">
+<li><div><strong>Una tarea tuya que se repite.</strong><span>Con ella vas a hacer la prueba.</span></div></li>
+<li><div><strong>Una IA de conversación.</strong><span>ChatGPT, Claude u otra, para los primeros escalones.</span></div></li>
+</ul></div>
+<div class="bloco"><h3>La guía no promete</h3><ul class="lista">
+<li><div><strong>Que llegues al AL5 en un plazo fijo.</strong><span>Depende de la tarea y de las pruebas.</span></div></li>
+<li><div><strong>Ahorro de dinero.</strong><span>El valor en la API es solo una comparación.</span></div></li>
+</ul></div>
+</div>
+</div></section>
+
+<!-- SEM-KIT: projeto só de leitura, sem programa para baixar -->
+
+<section id="comecar"><div class="wrap"><div class="col">
+<p class="kicker">Empieza ahora</p>
+<h2>Para encontrar tu nivel, pega esta instrucción en tu IA</h2>
+<ol class="tres">
+<li><p>Abre tu IA.</p></li>
+<li><p>Pega la instrucción y responde una pregunta a la vez.</p></li>
+<li><p>Prueba el siguiente paso con una tarea pequeña y vuelve a las <a href="#jeitos">partes</a>.</p></li>
+</ol>
+<div class="pedido">
+<div class="pedido-barra">
+<p>El texto es para la IA. Solo tienes que copiarlo.</p>
+<button class="btn" id="copiar" type="button">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar la instrucción</span></button>
+</div>
+<pre id="pedidoTxt">Quiero descubrir en qué nivel de autonomía uso la IA. La escalera es: AL1 solo converso; AL2 delego tareas; AL3 construyo mis flujos; AL4 el sistema trabaja y yo valido; AL5 funciona solo con control, después de buenos resultados; AL6 propone mejoras para que yo las apruebe; AL7 implementa mejoras dentro de límites, con posibilidad de volver atrás. Hazme hasta cinco preguntas, una a la vez, sobre una tarea que repito. Después dime en qué nivel está esa tarea y cuál es el paso más pequeño para subir uno, con lo que necesito revisar. Habla en lenguaje sencillo y no cambies nada en mi computadora sin mi sí.</pre>
+</div>
+<span aria-live="polite" class="vh" id="aviso" role="status"></span>
+<div class="cartoes3">
+<div class="bloco"><h3>¿Solo quieres leer?</h3><p class="mut">La <a href="#carta">carta</a> está completa en esta página.</p></div>
+<div class="bloco"><h3>¿Dónde descargar?</h3><p class="mut">No hay nada que instalar. El repositorio es <a href="https://github.com/inematds/vip-club-pro" target="_blank" rel="noopener">github.com/inematds/vip-club-pro</a>.</p></div>
+<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">El <a href="https://github.com/inematds/vip-club-pro/blob/main/README.es.md" target="_blank" rel="noopener">README</a> cuenta cómo está hecha la página.</p></div>
+</div>
+</div></div></section>
+
+<section id="video" data-gv-secao hidden><div class="wrap">
+<p class="kicker">Videos</p>
+<h2>Mira la Visión 2027 en video</h2>
+
+<!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
+
+
+<!-- VIDEOS:FIM -->
+</div></section>
+
+
+
+<section id="prova"><div class="wrap">
+<p class="kicker">Medido</p>
+<h2>Lo que se contó en 30 días</h2>
+<div class="numeros">
+<div class="numero"><b>40,7 mil M</b><span>tokens en Claude y Codex, del 26 de noviembre al 25 de diciembre de 2026.</span></div>
+<div class="numero"><b>US$ 29.216</b><span>lo que costaría el mismo uso en la API, a precio de lista.</span></div>
+<div class="numero"><b>6.045</b><span>commits, los registros de cambios, en el mismo período.</span></div>
+<div class="numero"><b>225</b><span>proyectos públicos nuevos en el mismo período.</span></div>
+</div>
+<p class="sub" style="font-size:.93rem">Fuente: <a href="https://github.com/inematds/40bilhoes/blob/main/METODO.md" target="_blank" rel="noopener">método de 40 Bilhões</a>, medido el 26 de diciembre de 2026.</p>
+</div></section>
+
+<section id="perguntas"><div class="wrap"><div class="col">
+<p class="kicker">Preguntas</p>
+<h2>Preguntas antes de empezar</h2>
+<div class="faq">
+<details><summary>¿Necesito programar?</summary><p>No para los dos primeros escalones. En AL3 pasas a la terminal, con ayuda de la IA.</p></details>
+<details><summary>¿INEMA.CLUB sigue?</summary><p>Sí. La carta menciona CLUB y PRO para 2027; lo que termina es el VIP de Telegram.</p></details>
+<details><summary>¿Necesito gastar como INEMA?</summary><p>No. El número muestra un laboratorio en uso intenso, no un requisito.</p></details>
+<details><summary>¿Qué son las inmersiones presenciales?</summary><p>Encuentros en vivo de INEMA. La carta los menciona sin fecha.</p></details>
+</div>
+</div></div></section>
+
+<section class="fecho"><div class="wrap">
+<h2>Y tú, en 2027, ¿vas a dormir o vas a probar?</h2>
+<p>Empieza por lo gratis en inema.club, directo en internet.</p>
+<div class="cta"><a class="btn" href="#comecar">Descubrir mi nivel</a></div>
+<p class="tresv"><a href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a> · <a href="https://inema.pro" target="_blank" rel="noopener">INEMA.PRO</a></p>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Pie de página">
+    <span>Visión 2027 · kit de INEMA</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/vip-club-pro" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Tema claro</button>
+</div></footer>
+<script>
+var T={"temaClaro": "Tema claro", "temaEscuro": "Tema oscuro", "copiado": "Copiado", "avisoCopiado": "Instrucción copiada.", "selecione": "Selecciona el texto y copia", "pausar": "Pausar", "repetir": "Repetir", "proximo": "Siguiente: ", "voltar": "Volver: ", "pegar": "Conseguir el kit", "ainda": "Todavía no. "};
+(function(){
+  var K='vip-club-pro-theme', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? T.temaEscuro : T.temaClaro; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopiado; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=T.selecione; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+})();
+
+/* Um loop rAF só, parado fora da tela; movimento reduzido = estado final parado. */
+(function(){
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches, FIM=3500;
+  var cenas=[].slice.call(document.querySelectorAll('[data-cena]')).map(function(el){
+    var n=+el.getAttribute('data-cena'),passo=+(el.getAttribute('data-ms')||700),btn=el.querySelector('[data-btn]');
+    var s={el:el,passo:passo,total:n*passo+FIM,t:0,vis:false,play:!reduz,btn:btn,its:[].slice.call(el.querySelectorAll('[data-at]'))};
+    btn.onclick=function(){if(s.t>=s.total-1){s.t=0;s.play=true}else s.play=!s.play;btn.textContent=s.play?T.pausar:T.repetir;kick()};
+    if(reduz){s.t=s.total-1;btn.textContent=T.repetir}
+    desenha(s);return s});
+  function desenha(s){var k=Math.floor(s.t/s.passo);s.its.forEach(function(e){var a=+e.getAttribute('data-at');e.classList.toggle('on',k>=a);e.classList.toggle('cur',k===a)})}
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){cenas.forEach(function(s){if(s.el===e.target)s.vis=e.isIntersecting})});kick()},{threshold:.2}):null;
+  cenas.forEach(function(s){if(io)io.observe(s.el);else s.vis=true});
+  var rodando=false,ult=0;
+  function kick(){if(!rodando&&cenas.some(function(s){return s.vis&&s.play})){rodando=true;ult=performance.now();requestAnimationFrame(loop)}}
+  function loop(now){var dt=Math.min(64,now-ult),algum=false;ult=now;cenas.forEach(function(s){if(!s.vis||!s.play)return;algum=true;s.t+=dt;if(s.t>=s.total){if(reduz){s.t=s.total-1;s.play=false;s.btn.textContent=T.repetir}else s.t=0}desenha(s)});if(algum)requestAnimationFrame(loop);else rodando=false}
+  kick();
+})();
+/* Formato 2.1: uma parte aberta por vez, desenho por casos e pergunta. Serve para qualquer número de partes. Textos em T. */
+(function(){
+  var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+  var partes=$$('.parte'), tri=$('.trilha'), links=tri?$$('a',tri):[];
+  var nome=function(i){return links[i]?links[i].textContent.replace(/^\d+\.\s*/,''):''};
+  document.documentElement.classList.add('js');
+  var topo=tri||partes[0], anc=document.createElement('div');
+  if(topo){ anc.className='ancora'; topo.parentNode.insertBefore(anc,topo); }
+  function abre(n,rola){
+    if(partes.length<2) return;
+    partes.forEach(function(p,i){ if(i+1===n) p.removeAttribute('hidden'); else p.setAttribute('hidden','onbeforematch' in document.body?'until-found':''); });
+    links.forEach(function(a,i){ if(i+1===n){a.setAttribute('aria-current','step');a.classList.add('visto')} else a.removeAttribute('aria-current'); });
+    var at=links[n-1]; if(at) tri.scrollLeft=at.offsetLeft-tri.offsetLeft-(tri.clientWidth-at.offsetWidth)/2;   /* muitas partes no celular: a ativa fica à vista */
+    if(rola){ anc.scrollIntoView(); var h=$('.p-tit',partes[n-1]); if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true})} }
+  }
+  partes.forEach(function(p,i){
+    var d=document.createElement('div'); d.className='passa';
+    function bt(h,t,c){var a=document.createElement('a');a.className=c;a.href=h;a.textContent=t;d.appendChild(a)}
+    if(i<partes.length-1) bt('#parte-'+(i+2),T.proximo+nome(i+1),'btn'); else if($('#comecar')) bt('#comecar',T.pegar,'btn');
+    if(i) bt('#parte-'+i,T.voltar+nome(i-1),'btn ghost');
+    p.appendChild(d); p.addEventListener('beforematch',function(){abre(i+1)});
+  });
+  function daUrl(rola){ var m=/^#parte-(\d+)$/.exec(location.hash); if(m&&partes[m[1]-1]) abre(+m[1],rola); }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('a[href^="#parte-"]'); if(!a||!$(a.getAttribute('href'))) return;
+    e.preventDefault(); var h=a.getAttribute('href'); if(location.hash!==h) history.pushState(null,'',h);
+    daUrl(true);
+    if(partes.length<2) $(h).scrollIntoView();
+    if(a.classList.contains('ir')){ var f=$(h+' .faca-cab'); if(f) f.scrollIntoView(); }
+  });
+  addEventListener('popstate',function(){daUrl(true)}); addEventListener('hashchange',function(){daUrl(true)});
+  abre(1); daUrl(true);
+
+  /* desenho: a escolha de cada grupo forma o caso ("a" ou "a+b") */
+  $$('.lab').forEach(function(L){
+    var gs=$$('[data-grupo]',L); if(!gs.length) return;
+    function pinta(){ var k=gs.map(function(g){var b=$('[aria-pressed=true]',g);return b?b.dataset.ver:''}).join('+');
+      $$('[data-caso]',L).forEach(function(c){ if(c.dataset.caso===k) c.removeAttribute('hidden'); else c.setAttribute('hidden','') }); }
+    gs.forEach(function(g){ var bs=$$('[data-ver]',g);
+      bs.forEach(function(b,i){ b.setAttribute('aria-pressed',i===0); b.addEventListener('click',function(){ bs.forEach(function(x){x.setAttribute('aria-pressed',x===b)}); pinta(); }); }); });
+    pinta();
+  });
+
+  $$('.quiz').forEach(function(q){ var bs=$$('[data-q]',q); bs.forEach(function(b){ b.addEventListener('click',function(){
+    bs.forEach(function(x){delete x.dataset.r}); var t=b.dataset.q, ok=t.indexOf('ok|')===0;
+    b.dataset.r=ok?'certo':'errado'; $('.dito',q).textContent=ok?t.slice(3):T.ainda+t; }) }) });
+})();
+</script>
+</body>
+</html>
