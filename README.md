@@ -6,7 +6,7 @@
 
 ## O que é
 
-A carta de Nei Maldaner para 2027: o INEMA.VIP do Telegram será encerrado, o conteúdo segue no [INEMA.PRO](https://inema.pro), e o convite é testar. A página traz a carta inteira, o número de dezembro (40,7 bilhões de tokens) e a escada de autonomia AL1 a AL7.
+A carta de Nei Maldaner para 2027: o centro passa a ser o [INEMA.PRO](https://inema.pro), o INEMA.VIP do Telegram continua atualizado, e o convite é testar. A página traz a carta inteira, o número de dezembro (40,7 bilhões de tokens) e a escada de autonomia AL1 a AL7.
 
 ## 📖 Guia de uso
 

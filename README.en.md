@@ -6,7 +6,7 @@
 
 ## What it is
 
-Nei Maldaner's letter for 2027: the INEMA.VIP Telegram group will be closed, the content stays on [INEMA.PRO](https://inema.pro), and the invitation is to test. The page has the full letter, December's figure (40.7 billion tokens) and the autonomy ladder from AL1 to AL7.
+Nei Maldaner's letter for 2027: [INEMA.PRO](https://inema.pro) becomes the center, the INEMA.VIP Telegram group keeps being updated, and the invitation is to test. The page has the full letter, December's figure (40.7 billion tokens) and the autonomy ladder from AL1 to AL7.
 
 ## 📖 User guide
 
