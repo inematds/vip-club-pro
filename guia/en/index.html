@@ -123,6 +123,15 @@
   .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
   .pub .usa b{color:var(--amb-t)}
 
+  /* telas do INEMA.PRO */
+  .telas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px;margin-top:28px}
+  .tela{margin:0}
+  .tela a{display:block;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .tela img{display:block;width:100%;height:auto}
+  .tela h3{font-size:1.15rem;font-weight:800;margin:14px 0 6px}
+  .tela figcaption p{margin:0;color:var(--mut);font-size:.97rem}
+  @media(max-width:700px){.telas{grid-template-columns:1fr}}
+
   /* passos */
   .passos{margin-top:34px;display:grid;gap:16px;max-width:860px}
   .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
@@ -499,7 +508,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
     <span class="sep" aria-hidden="true">-</span>
     <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
   </span>
-  <nav class="menu" aria-label="Sections"><a href="#carta">The letter</a><a href="#quem">Where to start</a><a href="#passos">How to do it</a><a href="#jeitos">3 questions</a><a href="#quanto-custa">How much it costs</a><a href="#comecar">Start now</a></nav>
+  <nav class="menu" aria-label="Sections"><a href="#carta">The letter</a><a href="#quem">Where to start</a><a href="#passos">How to do it</a><a href="#jeitos">3 questions</a><a href="#quanto-custa">How much it costs</a><a href="#comecar">Start now</a><a href="#por-dentro">Inside PRO</a></nav>
   <span class="lang" aria-label="Language"><a href="../">PT</a><a class="on" aria-current="true" href="./">EN</a><a href="../es/">ES</a></span>
 </div></div>
 
@@ -811,6 +820,21 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 </div></div></section>
 
 
+
+<section id="por-dentro"><div class="wrap">
+<p class="kicker">Inside INEMA.PRO</p>
+<h2>Write your problem and get a ready-made path</h2>
+<p class="sub">These screens are from the live site, on December 28, 2026. The question was really asked, and the answer is the one the site gave. The screens are in Portuguese.</p>
+<div class="telas">
+<figure class="tela"><a href="../assets/pro-trilhas.jpg" target="_blank" rel="noopener"><picture><source media="(max-width:700px)" srcset="../assets/pro-trilhas-m.jpg" width="720" height="960"><img src="../assets/pro-trilhas.jpg" width="1280" height="720" loading="lazy" alt="INEMA.PRO home screen with the tracks and the Acervo numbers"></picture></a><figcaption><h3>1. Choose a track</h3><p>Each track shows where to start and what the next step is. At the top of the page are the Acervo numbers: more than 21,000 items, including courses, projects, summaries and live classes.</p></figcaption></figure>
+<figure class="tela"><a href="../assets/pro-busca.jpg" target="_blank" rel="noopener"><picture><source media="(max-width:700px)" srcset="../assets/pro-busca-m.jpg" width="720" height="960"><img src="../assets/pro-busca.jpg" width="1280" height="720" loading="lazy" alt="Acervo search with the text “atendimento whatsapp” (WhatsApp customer service) highlighted"></picture></a><figcaption><h3>2. Search the Acervo</h3><p>Type a topic. “Atendimento whatsapp” (WhatsApp customer service) returned 138 results, which you can filter by type, group and level.</p></figcaption></figure>
+<figure class="tela"><a href="../assets/pro-perguntar.jpg" target="_blank" rel="noopener"><picture><source media="(max-width:700px)" srcset="../assets/pro-perguntar-m.jpg" width="720" height="960"><img src="../assets/pro-perguntar.jpg" width="1280" height="720" loading="lazy" alt="Question field with the text: I lose sales because I take too long to reply on WhatsApp. I want an AI attendant."></picture></a><figcaption><h3>3. Or describe the problem</h3><p>Don't know the name of what you're looking for? Click Perguntar (Ask) and write it your own way. You get 30 queries per month.</p></figcaption></figure>
+<figure class="tela"><a href="../assets/pro-caminho.jpg" target="_blank" rel="noopener"><picture><source media="(max-width:700px)" srcset="../assets/pro-caminho-m.jpg" width="720" height="960"><img src="../assets/pro-caminho.jpg" width="1280" height="720" loading="lazy" alt="Curadoria answer with the recommended path and the content to follow"></picture></a><figcaption><h3>4. Get the path</h3><p>The Curadoria reads the Acervo and tells you what is going on, the steps in order and the content to open.</p></figcaption></figure>
+<figure class="tela"><a href="../assets/pro-passo.jpg" target="_blank" rel="noopener"><picture><source media="(max-width:700px)" srcset="../assets/pro-passo-m.jpg" width="720" height="960"><img src="../assets/pro-passo.jpg" width="1280" height="720" loading="lazy" alt="Complete step-by-step guide for the WhatsApp attendant"></picture></a><figcaption><h3>5. Ask for the step-by-step guide</h3><p>When there is a ready-made project, you see what you'll need, the commands to copy and a prompt so your AI can build it with you.</p></figcaption></figure>
+<figure class="tela"><a href="../assets/pro-cerebro.jpg" target="_blank" rel="noopener"><picture><source media="(max-width:700px)" srcset="../assets/pro-cerebro-m.jpg" width="720" height="960"><img src="../assets/pro-cerebro.jpg" width="1280" height="720" loading="lazy" alt="Cérebro topic with the summary highlighted"></picture></a><figcaption><h3>6. Check the Cérebro</h3><p>What was taught in 29 Telegram groups is organized by subject: summary, images and files for each topic.</p></figcaption></figure>
+</div>
+<p class="sub" style="margin-top:28px"><a href="https://www.inema.pro" target="_blank" rel="noopener">INEMA.PRO</a> is for subscribers. If you don't subscribe yet, start with <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, which is free and opens right on the web.</p>
+</div></section>
 
 <section id="video" data-gv-secao><div class="wrap">
 <p class="kicker">Videos</p>

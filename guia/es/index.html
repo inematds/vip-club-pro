@@ -123,6 +123,15 @@
   .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
   .pub .usa b{color:var(--amb-t)}
 
+  /* telas do INEMA.PRO */
+  .telas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px;margin-top:28px}
+  .tela{margin:0}
+  .tela a{display:block;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .tela img{display:block;width:100%;height:auto}
+  .tela h3{font-size:1.15rem;font-weight:800;margin:14px 0 6px}
+  .tela figcaption p{margin:0;color:var(--mut);font-size:.97rem}
+  @media(max-width:700px){.telas{grid-template-columns:1fr}}
+
   /* passos */
   .passos{margin-top:34px;display:grid;gap:16px;max-width:860px}
   .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
@@ -499,7 +508,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
     <span class="sep" aria-hidden="true">-</span>
     <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
   </span>
-  <nav class="menu" aria-label="Secciones"><a href="#carta">La carta</a><a href="#quem">Por dónde empezar</a><a href="#passos">Cómo hacerlo</a><a href="#jeitos">3 preguntas</a><a href="#quanto-custa">Cuánto cuesta</a><a href="#comecar">Empieza ya</a></nav>
+  <nav class="menu" aria-label="Secciones"><a href="#carta">La carta</a><a href="#quem">Por dónde empezar</a><a href="#passos">Cómo hacerlo</a><a href="#jeitos">3 preguntas</a><a href="#quanto-custa">Cuánto cuesta</a><a href="#comecar">Empieza ya</a><a href="#por-dentro">Por dentro del PRO</a></nav>
   <span class="lang" aria-label="Idioma"><a href="../">PT</a><a href="../en/">EN</a><a class="on" aria-current="true" href="./">ES</a></span>
 </div></div>
 
@@ -811,6 +820,21 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 </div></div></section>
 
 
+
+<section id="por-dentro"><div class="wrap">
+<p class="kicker">Por dentro de INEMA.PRO</p>
+<h2>Escribe tu problema y recibe el camino listo</h2>
+<p class="sub">Estas pantallas son del sitio en uso, el 28/12/2026. La pregunta se hizo de verdad, y la respuesta es la que dio el sitio. Las pantallas están en portugués.</p>
+<div class="telas">
+<figure class="tela"><a href="../assets/pro-trilhas.jpg" target="_blank" rel="noopener"><picture><source media="(max-width:700px)" srcset="../assets/pro-trilhas-m.jpg" width="720" height="960"><img src="../assets/pro-trilhas.jpg" width="1280" height="720" loading="lazy" alt="Pantalla inicial de INEMA.PRO con las rutas y los números del Acervo"></picture></a><figcaption><h3>1. Elige una ruta</h3><p>Cada ruta muestra por dónde empezar y cuál es el siguiente paso. En la parte superior de la página están los números del Acervo: más de 21 mil elementos, entre cursos, proyectos, resúmenes y clases en vivo.</p></figcaption></figure>
+<figure class="tela"><a href="../assets/pro-busca.jpg" target="_blank" rel="noopener"><picture><source media="(max-width:700px)" srcset="../assets/pro-busca-m.jpg" width="720" height="960"><img src="../assets/pro-busca.jpg" width="1280" height="720" loading="lazy" alt="Búsqueda del Acervo con el texto “atendimento whatsapp” (atención por WhatsApp) destacado"></picture></a><figcaption><h3>2. Busca en el Acervo</h3><p>Escribe un tema. “Atendimento whatsapp” (atención por WhatsApp) dio 138 resultados, que puedes filtrar por tipo, grupo y nivel.</p></figcaption></figure>
+<figure class="tela"><a href="../assets/pro-perguntar.jpg" target="_blank" rel="noopener"><picture><source media="(max-width:700px)" srcset="../assets/pro-perguntar-m.jpg" width="720" height="960"><img src="../assets/pro-perguntar.jpg" width="1280" height="720" loading="lazy" alt="Campo de pregunta con el texto: Pierdo ventas porque tardo en responder en WhatsApp. Quiero un asistente con IA."></picture></a><figcaption><h3>3. O cuenta el problema</h3><p>¿No sabes cómo se llama lo que buscas? Haz clic en Perguntar (Preguntar) y escríbelo a tu manera. Son 30 consultas al mes.</p></figcaption></figure>
+<figure class="tela"><a href="../assets/pro-caminho.jpg" target="_blank" rel="noopener"><picture><source media="(max-width:700px)" srcset="../assets/pro-caminho-m.jpg" width="720" height="960"><img src="../assets/pro-caminho.jpg" width="1280" height="720" loading="lazy" alt="Respuesta de la Curadoria con el camino recomendado y los contenidos a seguir"></picture></a><figcaption><h3>4. Recibe el camino</h3><p>La Curadoria lee el Acervo y te devuelve lo que está pasando, los pasos en orden y los contenidos para abrir.</p></figcaption></figure>
+<figure class="tela"><a href="../assets/pro-passo.jpg" target="_blank" rel="noopener"><picture><source media="(max-width:700px)" srcset="../assets/pro-passo-m.jpg" width="720" height="960"><img src="../assets/pro-passo.jpg" width="1280" height="720" loading="lazy" alt="Paso a paso completo del asistente de WhatsApp"></picture></a><figcaption><h3>5. Pide el paso a paso</h3><p>Cuando existe un proyecto listo, ves qué necesitas para empezar, los comandos para copiar y un pedido para que tu IA lo monte contigo.</p></figcaption></figure>
+<figure class="tela"><a href="../assets/pro-cerebro.jpg" target="_blank" rel="noopener"><picture><source media="(max-width:700px)" srcset="../assets/pro-cerebro-m.jpg" width="720" height="960"><img src="../assets/pro-cerebro.jpg" width="1280" height="720" loading="lazy" alt="Tópico del Cérebro con el resumen destacado"></picture></a><figcaption><h3>6. Consulta el Cérebro</h3><p>Lo que se enseñó en 29 grupos de Telegram está organizado por tema: resumen, imágenes y archivos de cada tópico.</p></figcaption></figure>
+</div>
+<p class="sub" style="margin-top:28px"><a href="https://www.inema.pro" target="_blank" rel="noopener">INEMA.PRO</a> es para suscriptores. Si todavía no estás suscrito, empieza por <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, que es gratis y se abre directo en internet.</p>
+</div></section>
 
 <section id="video" data-gv-secao><div class="wrap">
 <p class="kicker">Videos</p>
