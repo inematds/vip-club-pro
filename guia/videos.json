@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "gbXQYqS2Wfg",
+   "tipo": "demo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "Escreva o seu problema e receba o caminho pronto: por dentro do INEMA.PRO",
+   "data": "2026-12-29",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "ZL-HVu2rRIs",
    "titulo": "2027: você vai dormir ou vai testar? A escada de autonomia da IA",
    "data": "2026-12-27",
